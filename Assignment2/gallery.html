@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Gallery</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fomantic-ui@2.9.4/dist/semantic.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fomantic-ui@2.9.4/dist/semantic.min.js"></script>
+</head>
+<body>
+<div id="container">
+<header><h1>My Photo Gallery</h1><p id="tagline">A few things I enjoy</p></header>
+<div id="content">
+<main style="width:100%">
+<div class="ui stackable menu site-menu" role="navigation" aria-label="Fomantic UI navigation"><a class="item" href="index.html">Home</a><a class="item" href="about.html">About Me</a><a class="item" href="hobbies.html">Hobbies</a><a class="item" href="interests.html">Interests</a><a class="item" href="contact.html">Contact Form</a><a class="item" href="gallery.html">Photo Gallery</a><a class="item" href="aquarium.html">Aquarium Guide</a></div>
+<div class="ui stackable grid">
+  <div class="sixteen wide column">
+    <div class="ui segment">
+      <h2>Explore My Hobbies and Interests</h2>
+      <p>This page uses the Fomantic UI grid and card components to present some of my interests.</p>
+    </div>
+  </div>
+  <div class="sixteen wide column">
+    <div class="ui three stackable cards">
+      <article class="card">
+        <div class="image"><img src="images/gaming.jpg" alt="Gaming"></div>
+        <div class="content"><a class="header">Gaming</a><div class="description">Playing video games helps me relax and have fun in my free time.</div></div>
+        <div class="extra content"><span class="ui blue label">Hobby</span></div>
+      </article>
+      <article class="card">
+        <div class="image"><img src="images/aquarium.jpg" alt="Aquarium"></div>
+        <div class="content"><a class="header">Aquariums</a><div class="description">I enjoy keeping fish, maintaining aquariums and learning about aquatic life.</div></div>
+        <div class="extra content"><span class="ui blue label">Hobby</span></div>
+      </article>
+      <article class="card">
+        <div class="image"><img src="images/fitness.jpg" alt="Fitness"></div>
+        <div class="content"><a class="header">Fitness</a><div class="description">Exercise gives me a way to stay active and improve my physical fitness.</div></div>
+        <div class="extra content"><span class="ui blue label">Hobby</span></div>
+      </article>
+    </div>
+  </div>
+  <div class="eight wide column">
+    <div class="ui fluid image"><img src="images/Technology.jpg" alt="Technology"></div>
+    <h3>Technology</h3><p>I am interested in computers and modern technology.</p>
+  </div>
+  <div class="eight wide column">
+    <div class="ui fluid image"><img src="images/programming.jpg" alt="Programming"></div>
+    <h3>Programming</h3><p>I enjoy learning programming languages and web development.</p>
+  </div>
+  <div class="sixteen wide column">
+    <div class="ui info message"><div class="header">Thanks for visiting!</div><p>Use the menu above to explore the other pages of my personal website.</p></div>
+  </div>
+</div>
+</main>
+</div>
+<footer>Photo Gallery – Fomantic UI</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="container">
+<header><h1>Contact Me</h1><p id="tagline">A simple form</p></header>
+<div id="content">
+<nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li><li><a href="hobbies.html">Hobbies</a></li><li><a href="interests.html">Interests</a></li><li><a href="contact.html">Contact Form</a></li><li><a href="gallery.html">Photo Gallery</a></li><li><a href="aquarium.html">Aquarium Guide</a></li></ul></nav>
+<main>
+<h2>Send Me a Message</h2>
+<form class="assignment-form" action="#" method="get">
+<div class="form-row">
+<div class="form-field">
+<label for="full-name">Full name </label>
+<input type="text" id="full-name" name="fullName" placeholder="Your full name" required minlength="2" maxlength="50" title="Enter at least 2 characters.">
+</div>
+<div class="form-field">
+<label for="email">Email address </label>
+<input type="email" id="email" name="email" placeholder="name@example.com" required title="Enter a valid email address.">
+</div>
+</div>
+<div class="form-row">
+<div class="form-field">
+<label for="age">Age</label>
+<input type="number" id="age" name="age" min="16" max="100" step="1" placeholder="e.g. 19" title="Age must be between 16 and 100.">
+</div>
+<div class="form-field">
+<label for="topic">What would you like to discuss? </label>
+<select id="topic" name="topic" required>
+<option value="">Choose a topic</option>
+<option value="web-development">Web development</option>
+<option value="technology">Technology</option>
+<option value="aquariums">Aquariums</option>
+<option value="gaming">Gaming</option>
+<option value="fitness">Fitness</option>
+</select>
+</div>
+</div>
+<fieldset>
+<legend class="form-label">Preferred reply method *</legend>
+<div class="choice-group">
+<label><input type="radio" name="replyMethod" value="email" required> Email</label>
+<label><input type="radio" name="replyMethod" value="website"> Website message</label>
+</div>
+</fieldset>
+<fieldset>
+<legend class="form-label">Which subjects interest you?</legend>
+<div class="choice-group">
+<label><input type="checkbox" name="interests" value="programming"> Programming</label>
+<label><input type="checkbox" name="interests" value="aquariums"> Aquariums</label>
+<label><input type="checkbox" name="interests" value="gaming"> Gaming</label>
+<label><input type="checkbox" name="interests" value="fitness"> Fitness</label>
+</div>
+</fieldset>
+<div class="form-field">
+<label for="message">Your message </label>
+<textarea id="message" name="message" rows="5" required minlength="10" maxlength="500" placeholder="Write at least 10 characters..." title="Please enter between 10 and 500 characters."></textarea>
+</div>
+
+
+<div class="form-actions">
+    <button type="submit">Submit form</button>
+    <button type="reset">Clear form</button>
+</div>
+
+</form>
+</main>
+</div>
+
+<footer>Contact Form - HTML and Flexbox</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aquarium Interest</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fomantic-ui@2.9.4/dist/semantic.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fomantic-ui@2.9.4/dist/semantic.min.js"></script>
+</head>
+<body>
+<div id="container">
+<header><h1>My Aquarium Interest</h1><p id="tagline">Learning about aquatic life</p></header>
+<div id="content">
+<main style="width:100%">
+<div class="ui stackable menu site-menu" role="navigation" aria-label="Fomantic UI navigation"><a class="item" href="index.html">Home</a><a class="item" href="about.html">About Me</a><a class="item" href="hobbies.html">Hobbies</a><a class="item" href="interests.html">Interests</a><a class="item" href="contact.html">Contact Form</a><a class="item" href="gallery.html">Photo Gallery</a><a class="item" href="aquarium.html">Aquarium Guide</a></div>
+<div class="ui stackable grid">
+  <div class="ten wide column">
+    <div class="ui segment">
+      <h2>Why I Like Aquariums</h2>
+      <p>I enjoy keeping fish and maintaining aquariums. I like learning about aquatic life and creating a healthy environment for fish and plants.</p>
+      <img class="ui fluid rounded image" src="images/aquarium.jpg" alt="My aquarium hobby">
+    </div>
+  </div>
+  <div class="six wide column">
+    <div class="ui raised segment">
+      <h3>What I Learn</h3>
+      <div class="ui relaxed divided list">
+        <div class="item"><i class="leaf icon"></i><div class="content"><div class="header">Aquatic plants</div><div class="description">Learning how plants grow underwater.</div></div></div>
+        <div class="item"><i class="tint icon"></i><div class="content"><div class="header">Water quality</div><div class="description">Understanding why stable water conditions matter.</div></div></div>
+        <div class="item"><i class="fish icon"></i><div class="content"><div class="header">Fish care</div><div class="description">Observing fish behaviour and daily care.</div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="sixteen wide column">
+    <h2>Example Aquarium Care Checklist</h2>
+    <p>This table is an example of routine observations, not a fixed care schedule for every aquarium.</p>
+    <table class="ui celled striped table">
+      <thead><tr><th>Area</th><th>What to observe</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>Fish behaviour</td><td>Swimming, breathing and appetite</td><td>Notice unusual changes early</td></tr>
+        <tr><td>Water quality</td><td>Test relevant water parameters</td><td>Check that conditions remain stable</td></tr>
+        <tr><td>Equipment</td><td>Filter flow and heater operation</td><td>Make sure equipment is working</td></tr>
+        <tr><td>Plants</td><td>New growth and algae</td><td>Monitor plant health and tank balance</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="sixteen wide column">
+    <h2>More About Aquarium Care</h2>
+    <p>The accordion below is an additional Fomantic UI component.(New)</p>
+    <div class="ui styled fluid accordion">
+      <div class="title"><i class="dropdown icon"></i> Why observe fish every day?</div>
+      <div class="content"><p>Regular observation helps you notice changes in swimming, breathing and feeding behaviour.</p></div>
+      <div class="title"><i class="dropdown icon"></i> Why check the filter?</div>
+      <div class="content"><p>The filter is an important part of aquarium equipment. Checking its flow can help you spot a problem early.</p></div>
+      <div class="title"><i class="dropdown icon"></i> Why monitor aquatic plants?</div>
+      <div class="content"><p>Plant growth and algae can provide useful clues about the condition of the aquarium.</p></div>
+    </div>
+  </div>
+</div>
+</main>
+</div>
+<footer>Aquarium Interest Fomantic UI</footer>
+</div>
+<script>$('.ui.accordion').accordion();</script>
+</body>
+</html>
